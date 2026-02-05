@@ -1,10 +1,13 @@
 # AI Decision Copilot
 
-Conversational AI decision-support agent that helps users evaluate readiness for career goals using explainable scoring and scenario simulation.
+Conversational AI decision-support agent that helps users evaluate readiness for career goals using explainable scoring, constraint detection, and scenario simulation.
+
+[Open in Colab](https://colab.research.google.com/github/Moiz2308/AI-Decision-Copilot/blob/main/ai_decision_copilot.ipynb)
 
 ---
 
 ## Features
+
 - Adaptive conversational input system
 - Explainable readiness scoring
 - Constraint detection
@@ -15,19 +18,12 @@ Conversational AI decision-support agent that helps users evaluate readiness for
 ---
 
 ## Tech Stack
-Python, Google Colab, Matplotlib
+
+Python  
+Google Colab  
+Matplotlib  
 
 ---
 
-## Example Output
-(Add dashboard screenshot here)
+## Project Structure
 
----
-
-## Project Context
-Built as part of the IBM SkillsBuild Applied Artificial Intelligence Project-Based Learning program.
-
----
-
-## How to Run
-Open the notebook in Google Colab and run all cells.
